@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="주우둥 개인 포트폴리오 - UI/UX 디자인, 3D 디자인, 인터랙션 디자인"
+    />
+    <title>주우둥 | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&family=Inter:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="주우둥 포트폴리오 홈">
+        <span class="brand-mark">주</span>
+        <span class="brand-text">주우둥</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a class="nav-link is-active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-panel" id="home" data-section>
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Visual Lab · Experimental Portfolio</p>
+          <h1>주우둥</h1>
+          <div class="hero-specialties" aria-label="전문 분야">
+            <span>UI/UX 디자인</span>
+            <span>3D 디자인</span>
+            <span>인터랙션 디자인</span>
+          </div>
+          <p class="hero-description">
+            사용자의 감정과 행동을 세심하게 관찰하고, 화면과 공간, 움직임이 자연스럽게
+            연결되는 감각적인 디지털 경험을 설계합니다.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">프로젝트 보기</a>
+            <a class="button ghost" href="#contact">연락하기</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="주우둥 프로필 이미지">
+          <button class="image-button portrait-wrap" type="button" data-lightbox-src="assets/profile.jpg">
+            <img src="assets/profile.jpg" alt="벚꽃 아래에서 촬영한 주우둥 프로필 사진" />
+          </button>
+        </div>
+      </section>
+
+      <section class="about section-panel" id="about" data-section>
+        <div class="section-heading reveal">
+          <p class="eyebrow">About</p>
+          <h2>따뜻한 미니멀리즘으로 사용자의 마음과 행동을 연결합니다.</h2>
+        </div>
+        <div class="about-grid">
+          <article class="glass-card about-card reveal">
+            <span class="card-kicker">Design Attitude</span>
+            <h3>Human-centered Design</h3>
+            <p>
+              문제의 구조를 먼저 이해하고, 시각적 완성도와 사용 맥락을 함께 고려해
+              오래 머무를 수 있는 경험을 만듭니다.
+            </p>
+          </article>
+          <article class="glass-card about-card reveal">
+            <span class="card-kicker">Strength</span>
+            <h3>Calm Technology</h3>
+            <p>
+              제품의 기능을 과하게 드러내기보다 필요한 순간에 부드럽게 반응하는
+              인터랙션과 정돈된 정보 흐름을 설계합니다.
+            </p>
+          </article>
+          <article class="glass-card about-card reveal">
+            <span class="card-kicker">Field</span>
+            <h3>Product · UX · Service</h3>
+            <p>
+              UI/UX 디자인, 3D 디자인, 인터랙션 디자인까지 사용자의 경험 전반을
+              하나의 이야기로 연결합니다.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="projects section-panel" id="projects" data-section>
+        <div class="section-heading reveal">
+          <p class="eyebrow">Selected Projects</p>
+          <h2>관찰에서 출발해 감각적인 해결책으로 완성한 프로젝트</h2>
+        </div>
+
+        <div class="project-grid">
+          <article
+            class="project-card project-card-large reveal"
+            data-project="ipmyeon"
+            tabindex="0"
+            aria-label="입면 프로젝트 상세 보기"
+          >
+            <button class="image-button project-image" type="button" data-lightbox-src="assets/project-ipmyeon.jpg">
+              <img src="assets/project-ipmyeon.jpg" alt="입면 스마트 수면 제품 프로젝트 이미지" />
+            </button>
+            <div class="project-content">
+              <div>
+                <span class="card-kicker">Smart Product · UI · UX</span>
+                <h3>입면</h3>
+                <p>
+                  몰입형 수면 환경과 다중 감각 경험을 통해 직장인의 불면증 문제를 완화하는
+                  스마트 제품 프로젝트입니다.
+                </p>
+              </div>
+              <button class="text-link" type="button" data-open-project="ipmyeon">자세히 보기</button>
+            </div>
+          </article>
+
+          <article
+            class="project-card reveal"
+            data-project="mindchat"
+            tabindex="0"
+            aria-label="MindChat 프로젝트 상세 보기"
+          >
+            <button class="image-button project-image" type="button" data-lightbox-src="assets/project-mindchat.jpg">
+              <img src="assets/project-mindchat.jpg" alt="MindChat 서비스 디자인 프로젝트 이미지" />
+            </button>
+            <div class="project-content">
+              <div>
+                <span class="card-kicker">Service Design · Social Design</span>
+                <h3>MindChat</h3>
+                <p>
+                  내향적인 고령층을 위한 친화적인 디지털 소통 환경과 정밀한 매칭 경험을
+                  제안합니다.
+                </p>
+              </div>
+              <button class="text-link" type="button" data-open-project="mindchat">자세히 보기</button>
+            </div>
+          </article>
+
+          <article
+            class="project-card reveal"
+            data-project="bob"
+            tabindex="0"
+            aria-label="Bob 프로젝트 상세 보기"
+          >
+            <button class="image-button project-image" type="button" data-lightbox-src="assets/project-bob.jpg">
+              <img src="assets/project-bob.jpg" alt="Bob 인터랙션 장치 프로젝트 이미지" />
+            </button>
+            <div class="project-content">
+              <div>
+                <span class="card-kicker">Interaction Device</span>
+                <h3>Bob</h3>
+                <p>
+                  시간 보상 행동과 도파민, 건강 문제의 관계를 체감하게 하는 인터랙티브 장치
+                  프로젝트입니다.
+                </p>
+              </div>
+              <button class="text-link" type="button" data-open-project="bob">자세히 보기</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact section-panel" id="contact" data-section>
+        <div class="contact-card reveal">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>새로운 제품 경험과 서비스 여정을 함께 이야기해요.</h2>
+            <p>
+              연락처: m2yutongzhou@outlook.com · 010-8165-5279
+            </p>
+          </div>
+          <a class="button primary" href="mailto:m2yutongzhou@outlook.com">메일 보내기</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 주우둥. Product Designer Portfolio.</p>
+    </footer>
+
+    <div class="modal" data-modal aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-backdrop" data-close-modal></div>
+      <article class="modal-panel" role="document">
+        <button class="icon-button modal-close" type="button" aria-label="상세 창 닫기" data-close-modal>
+          <span></span>
+          <span></span>
+        </button>
+        <button class="image-button modal-image" type="button" data-modal-lightbox>
+          <img src="" alt="" data-modal-image />
+        </button>
+        <div class="modal-copy">
+          <p class="card-kicker" data-modal-category></p>
+          <h2 id="modal-title" data-modal-title></h2>
+          <p data-modal-summary></p>
+          <div class="modal-tags" data-modal-tags></div>
+          <div class="modal-body" data-modal-body></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="lightbox" data-lightbox aria-hidden="true" role="dialog" aria-modal="true" aria-label="이미지 확대 보기">
+      <button class="icon-button lightbox-close" type="button" aria-label="이미지 닫기" data-close-lightbox>
+        <span></span>
+        <span></span>
+      </button>
+      <button class="lightbox-backdrop" type="button" aria-label="이미지 닫기" data-close-lightbox></button>
+      <img src="" alt="" data-lightbox-image />
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
